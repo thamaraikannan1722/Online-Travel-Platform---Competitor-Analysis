@@ -43,7 +43,7 @@ Excel Techniques Used:
 - Dashboard creation
 
 📈 Dashboard Highlights
-[(!DASHBOARD )]
+[(!DASHBOARD https://github.com/thamaraikannan1722/Online-Travel-Platform---Competitor-Analysis/blob/1ad3dce1a4 2b988b5b9ebd3dfb4ef148fcfea785/EXCEL/ONLINE%20TRAVEL.png)]
 
 The dashboard includes:
 
